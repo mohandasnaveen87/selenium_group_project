@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Simple_Form_Suite">
+ <listeners>
+<listener class-name="orangehrm.ScreenshotCapture"></listener>
+</listeners>
+  <test name="SimpleForm_chrometest" parallel="tests" >
+
+  <parameter name ="browser" value ="chrome"></parameter>
+  <classes>
+<!--  <class name="orangehrm.Simple_Form"></class>-->
+<!--<class name="orangehrm.LoginTest"></class>-->
+<!--<class name="orangehrm.SearchEmployeeById"></class>-->
+<class name="orangehrm.CreateAdmin"></class>
+<!--<class name="orangehrm.AddNewTransactionTest"></class>-->
+  </classes>
+  </test> <!-- SimpleForm -->
+   
+<!-- <test name="SimpleForm_edgetest" parallel="tests" >
+
+  <parameter name ="browser" value ="edge"></parameter>
+  <classes>
+<class name="orangehrm.Simple_Form"></class>
+	<class name="orangehrm.CreateAdmin"></class>
+  </classes>
+  </test>--><!-- SimpleForm -->
+   
+      
+  <!--<test name="SimpleForm_firefoxtest" parallel="tests" >
+
+  <parameter name ="browser" value ="firefox"></parameter>
+  <classes>
+<class name="orangehrm.Simple_Form"></class>
+<class name="orangehrm.CreateAdmin"></class>
+  </classes>
+  </test>--><!-- SimpleForm -->
+   
+
+</suite> <!-- Simple_Form_Suite -->
