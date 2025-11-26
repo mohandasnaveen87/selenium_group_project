@@ -13,6 +13,7 @@ import org.testng.annotations.Test;
 public class LoginTest extends BaseTest{
 	@Test(dataProvider = "loginData")
 	public void loginScenarios(String uname, String pwd,boolean expected) {
+		System.out.println("Begin test");
 	       boolean result=login(uname,pwd);
 	       Assert.assertEquals(result, expected, 
 	    	        result ? "Login succeeded" : "Login failed as expected");
